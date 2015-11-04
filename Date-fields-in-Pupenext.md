@@ -1,8 +1,8 @@
 There is two ways to display date fields in Pupenext.
 
-## Pickadate
+## Pickadate library
 
-Pickadate is activated by adding a `enable_pickadate` call to the required view and adding a `pickadate` class to an input element.
+Pickadate.js is activated by adding a `enable_pickadate` call to the required view and adding a `pickadate` class to an input element.
 
 ```ruby
 # _form.html.erb
@@ -16,12 +16,12 @@ Pickadate is activated by adding a `enable_pickadate` call to the required view 
 You can update the pickadate.js library with a rake task.
 
 ```bash
-$ rake pickadate:update
+rake pickadate:update
 ```
 
 ## Traditional fields
 
-If you need to use the traditional "three input fields" -method for dates, you must have `splittable_dates` enabled on the required field on your model. Then you can use `pupenext_date_field` form builder on that field.
+To use the traditional "three input fields" -method for dates, you must call `splittable_dates` with the field(s) on your model. Then you can use `pupenext_date_field` form builder on that field in your view.
 
 ```ruby
 # person.rb
